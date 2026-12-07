@@ -1,77 +1,73 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>SANSEI メニュー</title>
-<style>
-:root{--orange:#F5820A;--navy:#1F2A44;--cream:#FCEBD9;--line:#e7e7ea;--muted:#6b7280;}
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SANSEI 事務のメニュー</title><style>:root{--ink:#0F172A;--sub:#64748B;--line:#E2E8F0;--bg:#F1F5F9;--brand:#EA730C;
+--orange:#EA730C;--orange-t:#FFF1E5;--green:#0E9F6E;--green-t:#E3F7EF;--blue:#2563EB;--blue-t:#E8EFFE;--slate:#475569;--slate-t:#EEF1F5;--navy:#1E293B;--navy-t:#E2E8F0;}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
-body{margin:0;background:#f4f5f7;color:var(--navy);font-family:-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.5;}
-header{background:linear-gradient(135deg,var(--navy),#2c3a5e);color:#fff;padding:22px 18px 18px;}
-.logo{font-size:26px;font-weight:800;letter-spacing:1px;}
-.logo b{color:var(--orange);}
-header p{margin:6px 0 0;font-size:13px;opacity:.85;}
-.wrap{max-width:640px;margin:0 auto;padding:14px 14px 40px;}
-.sec{margin-top:22px;}
-.sec h2{font-size:15px;margin:0 0 10px;padding-left:10px;border-left:5px solid var(--orange);}
-a.card{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;
-padding:14px 15px;margin-bottom:10px;text-decoration:none;color:var(--navy);box-shadow:0 1px 2px rgba(0,0,0,.04);}
-a.card:active{background:var(--cream);}
-.ic{width:40px;height:40px;flex:none;border-radius:11px;background:var(--cream);color:var(--orange);
-display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;}
-.tx{min-width:0;}
-.tx .t{font-weight:700;font-size:15px;}
-.tx .d{font-size:12px;color:var(--muted);margin-top:2px;}
-.arw{margin-left:auto;color:#c3c6cc;font-size:20px;flex:none;}
-.note{background:#fff;border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:12.5px;color:var(--muted);margin-top:8px;}
-footer{text-align:center;font-size:11px;color:var(--muted);padding:20px;}
-</style>
-</head>
-<body>
-<header>
-<div class="logo"><b>SAN</b>SEI メニュー</div>
-</header>
-<div class="wrap">
-
-<div class="sec">
-<h2>アプリ一覧</h2>
-<a class="card" href="https://script.google.com/macros/s/AKfycbzPnmPHEfO1UD7e_yjzQyK3NnvR3bQYeM29EqFKr-kaNd53_OYsWnwtmE2644Newe7H/exec" target="_blank"><span class="ic">経</span><span class="tx"><div class="t">経費申請アプリ</div></span><span class="arw">›</span></a>
-<a class="card" href="https://script.google.com/macros/s/AKfycbyMtBVXHBju8VcIn-XcSMbfAy_22CWbarfehuHIpMl5EzvsnZqS9ACfbdlJIS1KdB0X/exec" target="_blank"><span class="ic">請</span><span class="tx"><div class="t">請求書申請アプリ</div></span><span class="arw">›</span></a>
-<a class="card" href="https://sansei-survey.netlify.app" target="_blank"><span class="ic">現</span><span class="tx"><div class="t">現調アプリ</div></span><span class="arw">›</span></a>
-<a class="card" href="https://ishikura-sansei.github.io/sansei-app/" target="_blank"><span class="ic">工</span><span class="tx"><div class="t">工事報告アプリ</div></span><span class="arw">›</span></a>
-<a class="card" href="https://script.google.com/macros/s/AKfycbwWTKB9nET2l4U-ODlpcNUlRUNTpsUdJlJPKzF0ZIUvq6Tval5ed3Mtct7omMN6MSH-/exec" target="_blank"><span class="ic">入</span><span class="tx"><div class="t">入退場アプリ</div></span><span class="arw">›</span></a>
-<a class="card" href="https://script.google.com/macros/s/AKfycbxjY9vjDm-fEKhu4ffF5Ma3AeTcZqvvIBIvHEb7Z-Fws6WuEInyeNISSwfMIpU5EqmW/exec" target="_blank"><span class="ic">写</span><span class="tx"><div class="t">施工写真チェックアプリ</div><div class="d">工事写真チェックシート（全41項目）</div></span><span class="arw">›</span></a>
-<a class="card" href="https://sansei-panel.netlify.app" target="_blank"><span class="ic">寸</span><span class="tx"><div class="t">太陽光寸法アプリ</div><div class="d">パネル寸法・蓄電池の離隔</div></span><span class="arw">›</span></a>
-<a class="card" href="https://ishikura-sansei.github.io/sansei-app/renkei.html" target="_blank"><span class="ic">連</span><span class="tx"><div class="t">連系のしくみ</div></span><span class="arw">›</span></a>
-<a class="card" href="https://ishikura-sansei.github.io/sansei-app/kessen.html" target="_blank"><span class="ic">単</span><span class="tx"><div class="t">単線結線図メーカー</div></span><span class="arw">›</span></a>
-  <a class="card" href="https://ishikura-sansei.github.io/sansei-app/atel.html" target="_blank"><span class="ic">納</span><span class="tx"><div class="t">ATEL納品マニュアル</div><div class="d">翌日工事の積み込み手順</div></span><span class="arw">›</span></a>
-  <a class="card" href="https://script.google.com/macros/s/AKfycbxKHUNUAYJ5BfPsuEeEMcsPtv1YxmFd9YsfSkDlj3TCbm0IlAI8GXqHe5uZAWCrB5lm/exec?mode=jimu" target="_blank"><span class="ic">資</span><span class="tx"><div class="t">資材発注アプリ（事務用）</div><div class="d">発注候補の確定・発注文の作成・入荷・棚卸</div></span><span class="arw">›</span></a>
-</div>
-
-<div class="sec">
-<h2>会計・支出（正本とデータ）</h2>
-<a class="card" href="https://docs.google.com/spreadsheets/d/1DWor3XpNtoTHqv_H-smTuab173iDQCi6UX3pCWztD-A/edit" target="_blank"><span class="ic">★</span><span class="tx"><div class="t">支出・収支管理（会計）</div><div class="d">現金出納・経費・請求・月次・税理士提出</div></span><span class="arw">›</span></a>
-<a class="card" href="https://docs.google.com/spreadsheets/d/1zoTJ964Kifd8UC7orN478payW0kv_mW_s1zE0Fa-FnA/edit" target="_blank"><span class="ic">経</span><span class="tx"><div class="t">経費DB</div><div class="d">経費アプリの送信先</div></span><span class="arw">›</span></a>
-<a class="card" href="https://docs.google.com/spreadsheets/d/1kaIuMnRbzWVGP-Xu0O-tDJuZbPjwqBAEXiRLkNPmkCc/edit" target="_blank"><span class="ic">支</span><span class="tx"><div class="t">請求書DB</div><div class="d">請求書申請アプリの送信先</div></span><span class="arw">›</span></a>
-<a class="card" href="https://docs.google.com/spreadsheets/d/1KdjysjwE95qG-a5vC-WWP05ZC_KaeEv775PMXzywhoY/edit" target="_blank"><span class="ic">固</span><span class="tx"><div class="t">固定費DB</div><div class="d">支出管理V2で使う固定費マスタ</div></span><span class="arw">›</span></a>
-</div>
-
-<div class="sec">
-<h2>マスタ・台帳（大元）</h2>
-<a class="card" href="https://docs.google.com/spreadsheets/d/1VhrrGRXwWKTns9RRHlllipa1MqMIs1Eb6vXd-mkNjE0/edit" target="_blank"><span class="ic">台</span><span class="tx"><div class="t">工事単価 データ台帳 v5</div><div class="d">★ここだけ直す→各出力へ反映</div></span><span class="arw">›</span></a>
-<a class="card" href="https://drive.google.com/drive/folders/1qwJo8uwieWS963qPrvG6fe-FYGKI30R4" target="_blank"><span class="ic">見</span><span class="tx"><div class="t">取引先提出用 単価表（最新）</div><div class="d">手順書・マスタ フォルダ内の最新版を開く</div></span><span class="arw">›</span></a>
-</div>
-
-<div class="sec">
-<h2>アプリのデータ置き場（DB）</h2>
-<a class="card" href="https://docs.google.com/spreadsheets/d/1dsdU9KJEKYKohImeKQIJ9kiOB4UiU5Rb7L4_sgex22M/edit" target="_blank"><span class="ic">現</span><span class="tx"><div class="t">現調DB</div><div class="d">現調アプリのデータ</div></span><span class="arw">›</span></a>
-<a class="card" href="https://docs.google.com/spreadsheets/d/1onPpspv_7Ib-5hn9hG1IrU3jrzQg24AfQx5huI1scUo/edit" target="_blank"><span class="ic">入</span><span class="tx"><div class="t">入退場記録</div><div class="d">入退場アプリのデータ</div></span><span class="arw">›</span></a>
-<a class="card" href="https://docs.google.com/spreadsheets/d/1pkHO2wPKwnp4--He0YyTuY5J_Kr0tzpeToxoKXLMG9s/edit" target="_blank"><span class="ic">資</span><span class="tx"><div class="t">資材_商品マスター v5</div><div class="d">商品マスター・発注記録・仕入履歴</div></span><span class="arw">›</span></a>
-</div>
-
-<div class="note">開かないリンクは共有未設定の可能性があります（ishikura@ で共有）。「1.3住宅用施工写真格納用」は対象外。</div>
-</div>
-<footer>SANSEI メニュー ／ 内勤用インデックス</footer>
-</body>
-</html>
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic",sans-serif;line-height:1.45;-webkit-font-smoothing:antialiased;}
+.top{background:radial-gradient(120% 140% at 100% 0%,#3B2A1A 0%,#0F172A 55%);color:#fff;padding:26px 20px 64px;}
+.top .in{max-width:760px;margin:0 auto;}
+.brand{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.18em;color:#FDBA74;}
+.brand i{width:8px;height:8px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(234,115,12,.25);}
+h1{margin:10px 0 4px;font-size:27px;font-weight:800;letter-spacing:.02em;}
+.top p{margin:0;font-size:13px;color:#CBD5E1;}
+main{max-width:760px;margin:-44px auto 0;padding:0 14px 32px;}
+.feat{display:flex;align-items:center;gap:16px;padding:20px;border-radius:20px;background:linear-gradient(135deg,#EA730C,#F59E0B);color:#fff;text-decoration:none;box-shadow:0 10px 24px -10px rgba(234,115,12,.6);margin-bottom:22px;}
+.feat .ic{background:rgba(255,255,255,.22);color:#fff;width:52px;height:52px;border-radius:15px;}
+.feat .t{font-size:19px;font-weight:800;}.feat .d{color:rgba(255,255,255,.88);font-size:13px;}
+.feat .go{margin-left:auto;font-size:13px;font-weight:700;background:#fff;color:#C2410C;border-radius:999px;padding:7px 14px;flex:none;}
+h2{font-size:13px;font-weight:700;color:var(--sub);margin:22px 4px 10px;letter-spacing:.06em;}
+main>h2:first-child{margin-top:0;color:#fff;opacity:0;height:0;margin:0;}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);}}
+a.tile{display:flex;flex-direction:column;gap:12px;background:#fff;border-radius:18px;padding:16px;text-decoration:none;color:var(--ink);border:1px solid rgba(15,23,42,.06);box-shadow:0 1px 2px rgba(15,23,42,.05);min-height:128px;}
+a.tile:active,a.row:active{transform:scale(.98);}
+.ic{width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;flex:none;}
+.ic svg{width:24px;height:24px;}
+.c-orange{background:var(--orange-t);color:var(--orange);}.c-green{background:var(--green-t);color:var(--green);}.c-blue{background:var(--blue-t);color:var(--blue);}.c-slate{background:var(--slate-t);color:var(--slate);}.c-navy{background:var(--navy-t);color:var(--navy);}
+.tile .t{font-size:15.5px;font-weight:700;line-height:1.3;}.tile .d{font-size:12px;color:var(--sub);margin-top:3px;}
+.big a.tile{min-height:150px;padding:18px;}.big .tile .t{font-size:17px;}.big .ic{width:52px;height:52px;border-radius:15px;}.big .ic svg{width:28px;height:28px;}
+.list{background:#fff;border-radius:18px;border:1px solid rgba(15,23,42,.06);overflow:hidden;}
+a.row{display:flex;align-items:center;gap:14px;padding:13px 16px;text-decoration:none;color:var(--ink);}
+a.row+a.row{border-top:1px solid var(--line);}
+a.row .ic{width:38px;height:38px;border-radius:11px;}a.row .ic svg{width:21px;height:21px;}
+.row .t{font-size:15px;font-weight:650;font-weight:600;}.row .d{font-size:12px;color:var(--sub);}
+.row .ch{margin-left:auto;color:#CBD5E1;flex:none;}
+.d:empty{display:none;}
+.help{margin-top:22px;background:#fff;border-radius:16px;padding:14px 16px;font-size:12.5px;color:var(--sub);line-height:1.75;border:1px solid rgba(15,23,42,.06);}
+.help b{color:var(--ink);}
+footer{text-align:center;font-size:11px;color:#94A3B8;padding:8px 20px 28px;}
+.top{position:relative;overflow:hidden;padding:24px 20px 72px;background:#0B1220;}
+.top::before{content:'';position:absolute;inset:0;background:radial-gradient(60% 90% at 95% -10%,rgba(234,115,12,.55),transparent 60%),radial-gradient(50% 70% at -10% 120%,rgba(37,99,235,.35),transparent 60%);}
+.top::after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:16px 16px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%);}
+.top .in{position:relative;z-index:1;}
+.hello{display:flex;justify-content:space-between;align-items:center;gap:10px;}
+.date{font-size:12.5px;color:#E2E8F0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:5px 11px;white-space:nowrap;backdrop-filter:blur(6px);}
+h1{font-size:28px;margin:12px 0 4px;}
+.feat{position:relative;overflow:hidden;background:linear-gradient(120deg,#EA580C 0%,#F59E0B 100%);}
+.feat::after{content:'';position:absolute;right:-30px;top:-40px;width:170px;height:170px;border-radius:50%;background:rgba(255,255,255,.12);}
+.feat::before{content:'';position:absolute;right:50px;bottom:-60px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.08);}
+.feat>*{position:relative;z-index:1;}
+.feat .go{display:flex;align-items:center;gap:4px;}
+a.tile{position:relative;overflow:hidden;transition:transform .15s ease,box-shadow .15s ease;}
+a.tile::after{content:'';position:absolute;right:-26px;top:-26px;width:90px;height:90px;border-radius:50%;opacity:.55;}
+a.tile.k-orange::after{background:radial-gradient(circle,var(--orange-t),transparent 70%);}a.tile.k-green::after{background:radial-gradient(circle,var(--green-t),transparent 70%);}
+a.tile.k-blue::after{background:radial-gradient(circle,var(--blue-t),transparent 70%);}a.tile.k-slate::after{background:radial-gradient(circle,var(--slate-t),transparent 70%);}
+a.tile>*{position:relative;z-index:1;}
+.tile .arr{position:absolute;right:14px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--bg);color:#94A3B8;display:flex;align-items:center;justify-content:center;}
+.tile .arr svg{width:14px;height:14px;}
+.ic.c-orange{background:linear-gradient(145deg,#FFF4EA,#FFE2C7);}.ic.c-green{background:linear-gradient(145deg,#EBFAF3,#CFF1E2);}.ic.c-blue{background:linear-gradient(145deg,#EEF3FF,#D6E2FD);}.ic.c-slate{background:linear-gradient(145deg,#F3F5F8,#E2E7EE);}
+h2{display:flex;align-items:center;gap:8px;}
+h2 .n{font-size:11px;font-weight:700;color:var(--sub);background:#E2E8F0;border-radius:999px;padding:1px 8px;}
+h2::before{content:'';width:4px;height:14px;border-radius:2px;background:var(--brand);}
+@media(hover:hover){a.tile:hover,a.feat:hover{transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(15,23,42,.25);}a.row:hover{background:#F8FAFC;}}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.feat,.grid>a,.list,.help{animation:up .45s ease both;}
+.grid>a:nth-child(2){animation-delay:.04s}.grid>a:nth-child(3){animation-delay:.08s}.grid>a:nth-child(4){animation-delay:.12s}.grid>a:nth-child(5){animation-delay:.16s}.grid>a:nth-child(6){animation-delay:.2s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.help{display:flex;gap:12px;align-items:flex-start;}
+.help .hi{width:34px;height:34px;border-radius:10px;background:var(--orange-t);color:var(--orange);display:flex;align-items:center;justify-content:center;flex:none;}
+.help .hi svg{width:19px;height:19px;}
+.help a{color:var(--blue);text-decoration:none;font-weight:600;}
+footer{display:flex;align-items:center;justify-content:center;gap:6px;}
+footer i{width:6px;height:6px;border-radius:50%;background:var(--brand);}
+</style></head><body>
+<div class="top"><div class="in"><div class="hello"><div class="brand"><i></i>SANSEI</div><span class="date" id="today"></span></div><h1>事務のメニュー</h1><p>社内（事務）用</p></div></div>
+<main><a class="feat" href="https://script.google.com/macros/s/AKfycbztpJZohhKUTgb74AILespAfV1GNLv0y_VJIsmEapqi7sWn2LgBGLVj-SorBVMNJwLxCg/exec" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span><div class="t">現場ポータル</div><div class="d">案件・予定・見積・請求の準備</div></span><span class="go">開く<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><h2>アプリ<span class="n">5</span></h2><div class="grid"><a class="tile k-green" href="https://script.google.com/macros/s/AKfycbzPnmPHEfO1UD7e_yjzQyK3NnvR3bQYeM29EqFKr-kaNd53_OYsWnwtmE2644Newe7H/exec" target="_blank" rel="noopener"><span class="ic c-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M8.5 8l3.5 4 3.5-4M12 12v5M9 13.5h6M9 16h6"/></svg></span><span><div class="t">経費申請アプリ</div><div class="d"></div></span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a><a class="tile k-green" href="https://script.google.com/macros/s/AKfycbyMtBVXHBju8VcIn-XcSMbfAy_22CWbarfehuHIpMl5EzvsnZqS9ACfbdlJIS1KdB0X/exec" target="_blank" rel="noopener"><span class="ic c-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><span><div class="t">請求書申請アプリ</div><div class="d"></div></span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a><a class="tile k-orange" href="https://sansei-survey.netlify.app" target="_blank" rel="noopener"><span class="ic c-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg></span><span><div class="t">現調アプリ</div><div class="d"></div></span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a><a class="tile k-orange" href="https://script.google.com/macros/s/AKfycbwWTKB9nET2l4U-ODlpcNUlRUNTpsUdJlJPKzF0ZIUvq6Tval5ed3Mtct7omMN6MSH-/exec" target="_blank" rel="noopener"><span class="ic c-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4a1 1 0 0 1 1-1h9l4 2v16"/><path d="M3 21h18M12 12h.01"/></svg></span><span><div class="t">入退場アプリ</div><div class="d"></div></span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a><a class="tile k-orange" href="https://script.google.com/macros/s/AKfycbxjY9vjDm-fEKhu4ffF5Ma3AeTcZqvvIBIvHEb7Z-Fws6WuEInyeNISSwfMIpU5EqmW/exec" target="_blank" rel="noopener"><span class="ic c-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg></span><span><div class="t">施工写真チェック</div><div class="d">全41項目のチェックシート</div></span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div><h2>お金のデータ<span class="n">2</span></h2><div class="list"><a class="row" href="https://docs.google.com/spreadsheets/d/1zoTJ964Kifd8UC7orN478payW0kv_mW_s1zE0Fa-FnA/edit" target="_blank" rel="noopener"><span class="ic c-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></svg></span><span><div class="t">経費DB</div><div class="d">経費アプリの送信先</div></span><svg class="ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a><a class="row" href="https://docs.google.com/spreadsheets/d/1kaIuMnRbzWVGP-Xu0O-tDJuZbPjwqBAEXiRLkNPmkCc/edit" target="_blank" rel="noopener"><span class="ic c-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></svg></span><span><div class="t">請求書DB</div><div class="d">請求書申請アプリの送信先</div></span><svg class="ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a></div><h2>台帳・管理表<span class="n">4</span></h2><div class="list"><a class="row" href="https://docs.google.com/spreadsheets/d/1BzeBlYOyWvDWic5uecWMfFRqk5lSDAljKA72u7Pesfw/edit" target="_blank" rel="noopener"><span class="ic c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16V11l2-5h10l2 5v5M3 16h18v3H3z"/><circle cx="7.5" cy="16" r="1.5"/><circle cx="16.5" cy="16" r="1.5"/></svg></span><span><div class="t">車両管理表</div><div class="d"></div></span><svg class="ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a><a class="row" href="https://docs.google.com/document/d/11y50ZhzTfPrll5jCCGKvXv-WJv7Qkv9KMzE0x0nEXR0/edit" target="_blank" rel="noopener"><span class="ic c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-6 6.5-6s6 2.5 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4.2 2 4.5 5"/></svg></span><span><div class="t">協力会社・作業員管理</div><div class="d"></div></span><svg class="ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a><a class="row" href="https://docs.google.com/spreadsheets/d/1VhrrGRXwWKTns9RRHlllipa1MqMIs1Eb6vXd-mkNjE0/edit" target="_blank" rel="noopener"><span class="ic c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/></svg></span><span><div class="t">工事単価台帳</div><div class="d">★ここだけ直す→各出力へ反映</div></span><svg class="ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a><a class="row" href="https://drive.google.com/drive/folders/1qwJo8uwieWS963qPrvG6fe-FYGKI30R4" target="_blank" rel="noopener"><span class="ic c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.5h18M3 15h18M9.5 4v16"/></svg></span><span><div class="t">取引先に出す単価表</div><div class="d">手順書・マスタ フォルダ内の最新版を開く</div></span><svg class="ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a></div><h2>現場アプリのデータ<span class="n">2</span></h2><div class="list"><a class="row" href="https://docs.google.com/spreadsheets/d/1dsdU9KJEKYKohImeKQIJ9kiOB4UiU5Rb7L4_sgex22M/edit" target="_blank" rel="noopener"><span class="ic c-slate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></svg></span><span><div class="t">現調DB</div><div class="d">現調アプリのデータ</div></span><svg class="ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a><a class="row" href="https://docs.google.com/spreadsheets/d/1onPpspv_7Ib-5hn9hG1IrU3jrzQg24AfQx5huI1scUo/edit" target="_blank" rel="noopener"><span class="ic c-slate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></svg></span><span><div class="t">入退場記録</div><div class="d">入退場アプリのデータ</div></span><svg class="ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a></div><div class="help">開かないリンクは共有未設定の可能性があります（ishikura@ で共有）。「1.3住宅用施工写真格納用」は対象外。</div></main><footer><i></i>株式会社SANSEI</footer><script>(function(){var d=new Date(),w="日月火水木金土"[d.getDay()];document.getElementById("today").textContent=(d.getMonth()+1)+"月"+d.getDate()+"日（"+w+"）";})();</script></body></html>
